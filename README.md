@@ -45,4 +45,4 @@ ai-tarot/
 ```
 
 > 技术栈：Node.js + Express + OpenAI/Claude API + Docker + aaPanel + Nginx  
-> 系统推荐：**Debian（天下第一！）**
+> 系统推荐：**Debian**
